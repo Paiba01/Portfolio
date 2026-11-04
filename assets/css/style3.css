@@ -1159,27 +1159,7 @@ h3 {
 
 /* ----- Footer ----- */
 
-/* ----- Fotos: bloque IA, trayectoria y logo de proyecto ----- */
-.ai-highlight-photo {
-  flex-shrink: 0;
-  width: 170px;
-  margin: 0;
-  border-radius: 14px;
-  overflow: hidden;
-}
-.ai-highlight-photo img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 3 / 4;
-  object-fit: cover;
-  object-position: 70% center;
-}
-@media only screen and (max-width: 900px) {
-  .ai-highlight { flex-wrap: wrap; }
-  .ai-highlight-text { flex: 1 1 260px; }
-  .ai-highlight-photo { width: 100%; }
-  .ai-highlight-photo img { aspect-ratio: 4 / 3; object-position: center 30%; }
-}
+/* ----- Fotos: trayectoria y logo de proyecto ----- */
 .job-photos {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -1523,9 +1503,15 @@ h1, h2, h3, h4, h5, h6 {
   letter-spacing: -0.02em;
 }
 .ai-highlight-text p { max-width: 68ch; color: var(--ink); }
-.ai-highlight-photo {
-  border-radius: 14px;
+@media only screen and (min-width: 901px) {
+  .ai-highlight-text {
+    display: grid;
+    grid-template-columns: minmax(180px, 0.6fr) 1fr;
+    gap: 40px;
+  }
+  .ai-highlight-text h3 { margin: 0; }
 }
+.ai-highlight-text h3 { margin-top: 0; }
 
 /* ----- Habilidades ----- */
 .skills-header h3 { font-size: 20px; }
