@@ -152,12 +152,13 @@ window.addEventListener("scroll", scrollActive);
 /** Download CV */
 
   function downloadCV() {
-      var pathCV = 'https://drive.google.com/uc?export=download&id=16LW9EJ-VHhakOZmPuSLihjXcOqI4wzVX';
+      var lang = document.documentElement.lang === 'en' ? 'EN' : 'ES';
+      var pathCV = 'assets/cv/CV-Pablo-Ibanez-' + lang + '.pdf';
       var linkTemp = document.createElement('a');
 
       linkTemp.href = pathCV;
       linkTemp.target = '_blank';
-      linkTemp.download = 'curriculum-PabloIbanez.pdf';
+      linkTemp.download = 'CV-Pablo-Ibanez-' + lang + '.pdf';
       document.body.appendChild(linkTemp);
       linkTemp.click();
 
