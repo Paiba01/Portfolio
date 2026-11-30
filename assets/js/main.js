@@ -237,6 +237,7 @@ var translations = {
     universidadDeCordobaLocation: "Córdoba",
     universidadDeCordobaJobTitle: "Ingeniería Informática",
     universidadDeCordobaDescription: "Grado en Ingeniería Informática con mención en Ingeniería del Software. Formación sólida en algoritmia, estructuras de datos, bases de datos y metodologías ágiles (Scrum), trabajando con Java, JavaScript, C, C++, SQL y Bash.",
+    universidadDeCordobaTalk: "Nov 2026 · Volví como ponente invitado para contar a los estudiantes cómo construí <strong>Lookea</strong> con IA: del plano a producción con agentes de código.",
     universidadComplutenseDeMadridTitle: "Universidad Complutense de Madrid",
     universidadComplutenseDeMadridLocation: "Remoto",
     universidadComplutenseDeMadridJobTitle: "Desarrollo de Apps Móviles",
@@ -370,6 +371,7 @@ var translations = {
     universidadDeCordobaYear: "2023",
     universidadDeCordobaDescription: 
       "Computer Engineering degree with a major in Software Engineering. Solid background in algorithms, data structures, databases and agile methodologies (Scrum), working with Java, JavaScript, C, C++, SQL and Bash.",
+    universidadDeCordobaTalk: "Nov 2026 · I went back as an invited speaker to show students how I built <strong>Lookea</strong> with AI: from blueprint to production with coding agents.",
     handAssignBallDescription: "Production platform to assign handball referees across three delegations: availability, designation PDFs, settlements, rankings and data isolated per delegation",
     fpEyebrow: "Live in production",
     lookeaTagline: "Your wardrobe, in your pocket.",
