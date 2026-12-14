@@ -251,7 +251,7 @@ var translations = {
     institutoNacionalDeCiberseguridadLocation: "Remoto",
     institutoNacionalDeCiberseguridadJobTitle: "Ciberseguridad Teletrabajando",
     institutoNacionalDeCiberseguridadDescription: "En el curso de Ciberseguridad en el Teletrabajo, me sumergí en las estrategias esenciales para proteger la información en entornos remotos. Desde técnicas de prevención de amenazas hasta prácticas de seguridad digital, adquirí conocimientos sólidos para salvaguardar la integridad de los datos en el mundo del teletrabajo.",
-    handAssignBallDescription: "Plataforma en producción para designar árbitros de balonmano en tres delegaciones: disponibilidades, designaciones en PDF, liquidaciones, ranking y datos aislados por delegación",
+    handAssignBallDescription: "Plataforma en producción para designar árbitros de balonmano: disponibilidades, designaciones en PDF, liquidaciones y clasificaciones",
     fpEyebrow: "En producción",
     lookeaTagline: "Tu armario, en tu bolsillo.",
     lookeaDescription: "PWA <em>mobile-first</em> para digitalizar tu armario, montar outfits, preparar la maleta y pedir opinión a tus amigos antes de salir de casa. La he diseñado, desarrollado y desplegado de principio a fin, y está probada con usuarios reales.",
@@ -372,7 +372,7 @@ var translations = {
     universidadDeCordobaDescription: 
       "Computer Engineering degree with a major in Software Engineering. Solid background in algorithms, data structures, databases and agile methodologies (Scrum), working with Java, JavaScript, C, C++, SQL and Bash.",
     universidadDeCordobaTalk: "Nov 2026 · I went back as an invited speaker to show students how I built <strong>Lookea</strong> with AI: from blueprint to production with coding agents.",
-    handAssignBallDescription: "Production platform to assign handball referees across three delegations: availability, designation PDFs, settlements, rankings and data isolated per delegation",
+    handAssignBallDescription: "Production platform to assign handball referees: availability, designation PDFs, settlements and rankings",
     fpEyebrow: "Live in production",
     lookeaTagline: "Your wardrobe, in your pocket.",
     lookeaDescription: "A <em>mobile-first</em> PWA to digitize your wardrobe, put outfits together, pack your suitcase and ask friends for their opinion before heading out. I designed, built and deployed it end to end, and it has been tested with real users.",
