@@ -359,21 +359,99 @@
                     </div>
                 </article>
 
+                <article class="featured-project featured-project--reverse">
+                    <div class="fp-visual fp-visual--handstar">
+                        <img class="fp-logo fp-logo--icon" src="assets/images/handstar/logo.svg" alt="Logo de HandStar" loading="lazy">
+                        <div class="fp-phones">
+                            <img src="assets/images/handstar/mercado.jpg" alt="HandStar: mercado de fichajes con presupuesto" loading="lazy">
+                            <img src="assets/images/handstar/jornada.jpg" alt="HandStar: el siete titular sobre la pista y sus puntos" loading="lazy">
+                            <img src="assets/images/handstar/clasificacion.jpg" alt="HandStar: clasificación de la partida" loading="lazy">
+                        </div>
+                    </div>
+
+                    <div class="fp-info">
+                        <h2 class="fp-title">HandStar</h2>
+                        <p class="fp-tagline fp-tagline--handstar" data-i18n="handStarTagline">El fantasy de balonmano de tu club.</p>
+                        <p class="fp-desc" data-i18n="handStarDescription">Un club da de alta a sus jugadores, de alevín a senior, y sus seguidores crean partidas, fichan jugadores reales, alinean un siete cada jornada y suman puntos según lo que pasa en la pista. Antes se llamaba ProHand: lo he rehecho desde cero y ya está en producción.</p>
+
+                        <ul class="fp-features">
+                            <li><div><strong data-i18n="handStarF1Title">Mercado y alineación</strong><span data-i18n="handStarF1">Fichajes con presupuesto y precios que suben o bajan según el rendimiento de cada jugador.</span></div></li>
+                            <li><div><strong data-i18n="handStarF2Title">Actas en PDF</strong><span data-i18n="handStarF2">El club sube el acta oficial del partido y la aplicación la lee para puntuar a cada jugador.</span></div></li>
+                            <li><div><strong data-i18n="handStarF3Title">Zona de clubes</strong><span data-i18n="handStarF3">Plantilla, equipos, jornadas y partidos, con entrenadores que solo gestionan sus equipos.</span></div></li>
+                            <li><div><strong data-i18n="handStarF4Title">Menores protegidos</strong><span data-i18n="handStarF4">Perfiles dentro de la cuenta del tutor, con consentimientos y fotos solo con autorización.</span></div></li>
+                        </ul>
+
+                        <p class="fp-process" data-i18n="handStarProcess"><i class="uil uil-sitemap" aria-hidden="true"></i> Especificación viva con cada decisión marcada, puntuación separada de la interfaz, tests unitarios y end-to-end con Playwright, scripts en Python para las plantillas de Excel y despliegue propio con Docker.</p>
+
+                        <div class="fp-stats">
+                            <div><span class="fp-stat-number">240+</span><span class="fp-stat-label">Tests</span></div>
+                            <div><span class="fp-stat-number">E2E</span><span class="fp-stat-label">Playwright</span></div>
+                            <div><span class="fp-stat-number">PWA</span><span class="fp-stat-label" data-i18n="lookeaInstallable">Instalable</span></div>
+                        </div>
+
+                        <div class="work-tags fp-tags"><span>Next.js 16</span><span>React 19</span><span>TypeScript</span><span>Tailwind</span><span>PostgreSQL</span><span>Drizzle ORM</span><span>Better Auth</span><span>Playwright</span><span>Vitest</span><span>Python</span><span>Docker</span></div>
+
+                        <div class="fp-actions">
+                            <a class="btn fp-btn" href="https://handstar.es" target="_blank" rel="noopener"><span data-i18n="handStarCta">Probar HandStar</span> <i class="uil uil-external-link-alt"></i></a>
+                            <span class="fp-live"><span class="current-dot"></span><span data-i18n="fpEyebrow">En producción</span></span>
+                        </div>
+                    </div>
+
+                    <div class="fp-gallery">
+                        <img src="assets/images/handstar/acta.jpg" alt="HandStar: acta leída con el marcador del partido" loading="lazy">
+                        <img src="assets/images/handstar/puntos.jpg" alt="HandStar: puntos definitivos de la jornada" loading="lazy">
+                        <img src="assets/images/handstar/ficha.jpg" alt="HandStar: ficha de un jugador con puntos y precio" loading="lazy">
+                        <img src="assets/images/handstar/foto.jpg" alt="HandStar: foto de un jugador con autorización del tutor" loading="lazy">
+                    </div>
+                </article>
+
+                <article class="featured-project">
+                    <div class="fp-info">
+                        <h2 class="fp-title">HandAssignBall</h2>
+                        <p class="fp-tagline fp-tagline--hab" data-i18n="habTagline">De la encuesta a la liquidación.</p>
+                        <p class="fp-desc" data-i18n="habDescription">Designaciones arbitrales de balonmano. Resuelve el ciclo de cada semana: se pregunta a los árbitros cuándo pueden, el delegado reparte los partidos y se publica el resultado. Después, cada árbitro ve lo que cobra y la delegación liquida el mes. Sustituye a los mensajes y las hojas de cálculo, y la usan árbitros y administradores.</p>
+
+                        <ul class="fp-features">
+                            <li><div><strong data-i18n="habF1Title">Disponibilidad</strong><span data-i18n="habF1">Encuesta semanal automática por correo, que se contesta desde el móvil sin iniciar sesión.</span></div></li>
+                            <li><div><strong data-i18n="habF2Title">Designaciones</strong><span data-i18n="habF2">Propone candidatos y avisa de incompatibilidades sin bloquear: la última palabra es del delegado.</span></div></li>
+                            <li><div><strong data-i18n="habF3Title">Liquidación</strong><span data-i18n="habF3">Derechos, dietas y kilometraje por partido, con informe en PDF, Excel y cierre de mes.</span></div></li>
+                            <li><div><strong data-i18n="habF4Title">Comunidad</strong><span data-i18n="habF4">Tablón, cortes de vídeo, ranking y estadísticas para que los árbitros entren cada semana.</span></div></li>
+                        </ul>
+
+                        <p class="fp-process" data-i18n="habProcess"><i class="uil uil-sitemap" aria-hidden="true"></i> Monorepo con API en NestJS y TypeORM sobre MySQL, y web en React con Vite, Tailwind y shadcn/ui. Las reglas de balonmano viven aparte del framework, cada una con sus tests. Desplegada con Docker y nginx, con una demo pública sin cuenta.</p>
+
+                        <div class="fp-stats">
+                            <div><span class="fp-stat-number">100</span><span class="fp-stat-label">Commits</span></div>
+                            <div><span class="fp-stat-number">360+</span><span class="fp-stat-label">Tests</span></div>
+                            <div><span class="fp-stat-number">Demo</span><span class="fp-stat-label" data-i18n="habNoAccount">Sin cuenta</span></div>
+                        </div>
+
+                        <div class="work-tags fp-tags"><span>React</span><span>TypeScript</span><span>Vite</span><span>Tailwind</span><span>shadcn/ui</span><span>React Query</span><span>NestJS</span><span>TypeORM</span><span>MySQL</span><span>Jest</span><span>Docker</span></div>
+
+                        <div class="fp-actions">
+                            <a class="btn fp-btn" href="https://handassignball.com/demo" target="_blank" rel="noopener"><span data-i18n="habCta">Probar la demo</span> <i class="uil uil-external-link-alt"></i></a>
+                            <span class="fp-live"><span class="current-dot"></span><span data-i18n="fpEyebrow">En producción</span></span>
+                            <span class="fp-private"><i class="uil uil-lock-alt" aria-hidden="true"></i> <span data-i18n="privateRepo">Repositorio privado</span></span>
+                        </div>
+                    </div>
+
+                    <div class="fp-visual fp-visual--hab">
+                        <img class="fp-logo" src="assets/images/handassignball-logo.png" alt="Logo de HandAssignBall" loading="lazy">
+                        <div class="fp-screens">
+                            <img class="fp-screen-desktop" src="assets/images/handassignball/designaciones.jpg" alt="HandAssignBall: designaciones de la semana con propuestas y avisos" loading="lazy">
+                            <img class="fp-screen-phone" src="assets/images/handassignball/mis-partidos.jpg" alt="HandAssignBall: los partidos del árbitro en el móvil" loading="lazy">
+                        </div>
+                    </div>
+
+                    <div class="fp-gallery fp-gallery--wide">
+                        <img src="assets/images/handassignball/disponibilidad.jpg" alt="HandAssignBall: disponibilidad de la semana" loading="lazy">
+                        <img src="assets/images/handassignball/liquidaciones.jpg" alt="HandAssignBall: liquidación del mes" loading="lazy">
+                        <img src="assets/images/handassignball/estadisticas.jpg" alt="HandAssignBall: estadísticas de los árbitros" loading="lazy">
+                    </div>
+                </article>
+
                 <h3 class="projects-subtitle" data-i18n="otherProjects">Otros proyectos</h3>
                 <div class="work-container">
-                    <a class="work-card" href="https://handassignball.com" target="_blank" rel="noopener">
-                        <div class="work-cover work-cover--logo">
-                            <span class="work-badge" data-i18n="inProduction">En producción</span>
-                            <img src="assets/images/handassignball-logo.png" alt="Logo de HandAssignBall" loading="lazy">
-                        </div>
-                        <div class="work-body">
-                            <h3>HandAssignBall</h3>
-                            <p data-i18n="handAssignBallDescription">Plataforma en producción para designar árbitros de balonmano: disponibilidades, designaciones en PDF, liquidaciones y clasificaciones</p>
-                            <div class="work-tags"><span>React</span><span>TypeScript</span><span>NestJS</span><span>MySQL</span><span>TypeORM</span><span>Docker</span></div>
-                        </div>
-                        <span class="work-link"><i class="uil uil-external-link-alt"></i> handassignball.com</span>
-                    </a>
-
                     <a class="work-card" href="https://github.com/Paiba01/ArenaAlly" target="_blank" rel="noopener">
                         <div class="work-cover work-cover--1">
                             <img src="assets/images/arenaally.png" alt="Captura de la pantalla de inicio de ArenaAlly" loading="lazy">
