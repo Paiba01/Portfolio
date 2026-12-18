@@ -1893,3 +1893,9 @@ footer .bottom-footer { padding-inline: 20px; }
 @media only screen and (max-width: 640px) {
   .fp-gallery--wide { grid-template-columns: 1fr; }
 }
+
+/* Lookea: las capturas son crema sobre crema; una sombra las separa del fondo */
+.fp-visual:not(.fp-visual--handstar):not(.fp-visual--hab) .fp-phones img {
+  border: 1px solid rgba(110, 72, 40, 0.12);
+  box-shadow: 0 18px 40px rgba(110, 72, 40, 0.22);
+}
